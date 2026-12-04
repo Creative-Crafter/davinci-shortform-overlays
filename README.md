@@ -1,7 +1,25 @@
 <p align="center">
   <img src="logo.png" alt="Shortform Overlay Logo" width="200">
 </p>
-
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/Creative-Crafter/davinci-shortform-overlays/total?label=Downloads&color=white&style=flat&labelColor=white">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/downloads/Creative-Crafter/davinci-shortform-overlays/total?label=Downloads&color=black&style=flat&labelColor=black">
+    <img src="https://img.shields.io/github/downloads/Creative-Crafter/davinci-shortform-overlays/total?label=Downloads&color=white&style=flat&labelColor=white" alt="GitHub Downloads">
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/Creative-Crafter/davinci-shortform-overlays">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/Creative-Crafter/davinci-shortform-overlays?color=black&style=flat&labelColor=black">
+    <img src="https://img.shields.io/github/stars/Creative-Crafter/davinci-shortform-overlays?color=white&style=flat&labelColor=white" alt="GitHub Stars">
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/license/Creative-Crafter/davinci-shortform-overlays?label=License&color=white&style=flat&labelColor=white">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/license/Creative-Crafter/davinci-shortform-overlays?label=License&color=black&style=flat&labelColor=black">
+    <img src="https://img.shields.io/github/license/Creative-Crafter/davinci-shortform-overlays?label=License&color=white&style=flat&labelColor=white" alt="GitHub License">
+  </picture>
+</p>
 # Shortform Overlay for DaVinci Resolve
 
 An open-source DaVinci Resolve template providing instant, drop-down safe-zone overlays for TikTok, YouTube Shorts, Instagram Reels, Snapchat Spotlight, and a combined multiplatform view, complete with an opacity slider directly below the selection menu, to ensure your vertical video content is never cut off by platform UI.
